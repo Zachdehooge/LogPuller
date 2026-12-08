@@ -1,0 +1,11 @@
+[project]
+name = "logpuller"
+version = "0.1.0"
+description = "A TUI log pulling script"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "pytest>=9.2.0",
+    "rich>=15.0.0",
+    "textual>=8.2.8",
+]
